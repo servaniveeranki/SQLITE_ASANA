@@ -1,0 +1,13 @@
+# Core dependencies
+python-dotenv
+pandas
+SQLAlchemy
+sqlite-utils
+Faker
+python-dateutil
+requests
+loguru
+uuid
+jinja2
+# LLM integration (optional)
+openai
